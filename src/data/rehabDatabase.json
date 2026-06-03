@@ -1,0 +1,704 @@
+[
+  {
+    "id": "neck",
+    "name": "Neck",
+    "description": "Relieve tension, improve cervical spine mobility, and strengthen supporting neck muscles.",
+    "iconName": "fitness-outline",
+    "conditions": [
+      {
+        "id": "neck_stiffness",
+        "name": "Cervical Stiffness & Mobility",
+        "description": "Gentle range of motion exercises to restore flexibility and alleviate tight neck joints.",
+        "exercises": [
+          {
+            "id": "neck_range_of_motion",
+            "name": "Neck Range of Motion (3-Way)",
+            "category": "Warmup",
+            "reps": "10 repetitions each direction",
+            "sets": "2 sets",
+            "holdDuration": "2-3 seconds",
+            "daysPerWeek": "5-7",
+            "targetMuscles": [
+              "Sternocleidomastoid",
+              "Splenius capitis",
+              "Upper Trapezius"
+            ],
+            "equipment": "None",
+            "instructions": [
+              "Sit or stand upright with shoulders relaxed and back straight.",
+              "Slowly turn your head to the right until you feel a gentle stretch, then return to center.",
+              "Repeat to the left.",
+              "Tilt your head side-to-side, bringing your right ear toward your right shoulder. Return to center and repeat to the left.",
+              "Slowly tuck your chin downward toward your chest. Return to center."
+            ],
+            "warnings": [
+              "Do not force the stretch beyond a comfortable range.",
+              "Avoid quick, jerky movements."
+            ],
+            "commonMistakes": [
+              "Shrugging the shoulders upward to meet the ears.",
+              "Holding your breath while stretching."
+            ],
+            "tags": [
+              "warmup",
+              "no-equipment",
+              "gentle"
+            ]
+          },
+          {
+            "id": "chin_tucks",
+            "name": "Chin Tucks (Cervical Retraction)",
+            "category": "Stretching",
+            "reps": "10 repetitions",
+            "sets": "3 sets",
+            "holdDuration": "5 seconds",
+            "daysPerWeek": "5-7",
+            "targetMuscles": [
+              "Deep Cervical Flexors",
+              "Suboccipitals"
+            ],
+            "equipment": "None",
+            "instructions": [
+              "Sit upright with eyes looking straight ahead.",
+              "Keep your chin level (do not tilt your head down).",
+              "Pull your head straight backward, as if creating a double chin.",
+              "Hold for 5 seconds, then relax back to the starting position."
+            ],
+            "warnings": [
+              "Do not tilt your head downward. The motion is horizontal.",
+              "Stop if this causes sharp pain or radiating tingling down the arms."
+            ],
+            "commonMistakes": [
+              "Looking down towards the floor.",
+              "Jutting the head forward quickly."
+            ],
+            "tags": [
+              "posture",
+              "alignment",
+              "sitting"
+            ]
+          },
+          {
+            "id": "upper_trap_stretch",
+            "name": "Upper Trapezius Stretch",
+            "category": "Stretching",
+            "reps": "3 repetitions per side",
+            "sets": "2 sets",
+            "holdDuration": "20-30 seconds",
+            "daysPerWeek": "5-7",
+            "targetMuscles": [
+              "Upper Trapezius",
+              "Levator Scapulae"
+            ],
+            "equipment": "None",
+            "instructions": [
+              "Sit upright in a chair. Sit on your right hand to anchor your right shoulder down.",
+              "Place your left hand over the top of your head.",
+              "Gently pull your left ear toward your left shoulder until you feel a comfortable stretch in the right side of your neck.",
+              "Hold for 20-30 seconds, then repeat on the opposite side."
+            ],
+            "warnings": [
+              "Never yank or pull aggressively on your head.",
+              "Keep your spine tall; do not lean your whole torso."
+            ],
+            "commonMistakes": [
+              "Letting the anchored shoulder rise up.",
+              "Leaning the upper body to the side."
+            ],
+            "tags": [
+              "flexibility",
+              "sitting"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shoulder",
+    "name": "Shoulder",
+    "description": "Rebuild rotator cuff stability, recover joint mobility, and strengthen shoulder stabilizers.",
+    "iconName": "body-outline",
+    "conditions": [
+      {
+        "id": "rotator_cuff_rehab",
+        "name": "Rotator Cuff Rehabilitation",
+        "description": "Post-acute phase exercises to rebuild subacromial space, restore shoulder stability, and strengthen cuff tendons.",
+        "exercises": [
+          {
+            "id": "shoulder_pendulum",
+            "name": "Pendulum (Codman's Exercise)",
+            "category": "Warmup",
+            "reps": "20 circles clockwise & counter-clockwise",
+            "sets": "2 sets",
+            "holdDuration": "Continuous flow",
+            "daysPerWeek": "5-7",
+            "targetMuscles": [
+              "Supraspinatus",
+              "Infraspinatus",
+              "Deltoids"
+            ],
+            "equipment": "Table or Chair for support",
+            "instructions": [
+              "Stand next to a table or sturdy chair. Bend forward at the hips, keeping your back flat.",
+              "Place your non-injured hand on the table for support.",
+              "Let your injured arm hang straight down, completely relaxed.",
+              "Gently sway your body to initiate a small circular motion with the hanging arm. Let gravity and body momentum move the arm (do not actively use shoulder muscles).",
+              "Perform clockwise and counter-clockwise circles, then swing front-to-back and side-to-side."
+            ],
+            "warnings": [
+              "Do not actively lift or rotate the arm with your shoulder muscles.",
+              "Keep circles small and controlled."
+            ],
+            "commonMistakes": [
+              "Using active shoulder muscle power rather than gravity/torso movement.",
+              "Rounding the lower back excessively."
+            ],
+            "tags": [
+              "gravity-assisted",
+              "passive",
+              "warmup"
+            ]
+          },
+          {
+            "id": "scapular_squeezes",
+            "name": "Scapular Squeezes (Shoulder Blade Pinches)",
+            "category": "Strengthening",
+            "reps": "12 repetitions",
+            "sets": "3 sets",
+            "holdDuration": "5 seconds",
+            "daysPerWeek": "4-5",
+            "targetMuscles": [
+              "Rhomboids",
+              "Middle Trapezius"
+            ],
+            "equipment": "None",
+            "instructions": [
+              "Stand or sit tall with your arms relaxed at your sides.",
+              "Keep your shoulders down (do not shrug).",
+              "Squeeze your shoulder blades together behind you, as if holding a pencil between them.",
+              "Hold this squeeze for 5 seconds, then slowly release."
+            ],
+            "warnings": [
+              "Do not raise your shoulders toward your ears.",
+              "Perform with control; avoid snapping back."
+            ],
+            "commonMistakes": [
+              "Shrugging up instead of pulling back and down.",
+              "Arching the lower back to compensate."
+            ],
+            "tags": [
+              "strengthening",
+              "no-equipment",
+              "posture"
+            ]
+          },
+          {
+            "id": "shoulder_external_rotation_isometric",
+            "name": "Isometric Shoulder External Rotation",
+            "category": "Strengthening",
+            "reps": "10 repetitions",
+            "sets": "3 sets",
+            "holdDuration": "5-8 seconds",
+            "daysPerWeek": "4-5",
+            "targetMuscles": [
+              "Infraspinatus",
+              "Teres Minor"
+            ],
+            "equipment": "Sturdy wall or door frame",
+            "instructions": [
+              "Stand sideways next to a wall, with your injured arm closer to the wall.",
+              "Bend your elbow to a 90-degree angle, keeping your upper arm tucked firmly against your rib cage.",
+              "Place the back of your hand against the wall.",
+              "Press the back of your hand outward into the wall as if rotating your arm open. Keep your elbow tucked.",
+              "Press with moderate effort (no sharp pain), hold, then release."
+            ],
+            "warnings": [
+              "Your elbow must stay tucked against your side. Use a rolled towel if needed.",
+              "Do not press to the point of pain."
+            ],
+            "commonMistakes": [
+              "Letting the elbow drift away from the torso.",
+              "Leaning your whole body weight into the wall."
+            ],
+            "tags": [
+              "isometric",
+              "strengthening",
+              "stability"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower_back",
+    "name": "Lower Back",
+    "description": "Stabilize the lumbar spine, relieve stiffness, and strengthen the core/lower back support system.",
+    "iconName": "shield-outline",
+    "conditions": [
+      {
+        "id": "back_stiffness",
+        "name": "Lower Back Pain & Stiffness",
+        "description": "Safe mobility exercises to decompress the lumbar spine and activate protective deep abdominal stabilizers.",
+        "exercises": [
+          {
+            "id": "cat_cow_stretch",
+            "name": "Cat-Cow Flow",
+            "category": "Warmup",
+            "reps": "10 cycles",
+            "sets": "2 sets",
+            "holdDuration": "3 seconds per position",
+            "daysPerWeek": "5-7",
+            "targetMuscles": [
+              "Erector Spinae",
+              "Rectus Abdominis",
+              "Multifidus"
+            ],
+            "equipment": "Yoga Mat (optional)",
+            "instructions": [
+              "Begin on your hands and knees in a tabletop position. Ensure hands are under shoulders and knees under hips.",
+              "Inhale: Slowly arch your back, letting your belly sink toward the floor while lifting your chest and tailbone (Cow pose).",
+              "Exhale: Round your spine upward toward the ceiling, tucking your chin and tailbone downward (Cat pose).",
+              "Transition smoothly between both positions, matching your breath."
+            ],
+            "warnings": [
+              "Do not force extreme arching or rounding if it triggers pain.",
+              "Perform slowly without jerking."
+            ],
+            "commonMistakes": [
+              "Locking the elbows completely.",
+              "Moving only the neck instead of the entire spine."
+            ],
+            "tags": [
+              "warmup",
+              "spine-mobility"
+            ]
+          },
+          {
+            "id": "pelvic_tilts",
+            "name": "Pelvic Tilts",
+            "category": "Stretching",
+            "reps": "12 repetitions",
+            "sets": "3 sets",
+            "holdDuration": "5 seconds",
+            "daysPerWeek": "5-7",
+            "targetMuscles": [
+              "Transversus Abdominis",
+              "Gluteus Maximus"
+            ],
+            "equipment": "Comfortable flat surface",
+            "instructions": [
+              "Lie on your back with knees bent and feet flat on the floor.",
+              "Place a hand under your lower back to feel the natural curve.",
+              "Contract your abdominal muscles and flatten your lower back completely against the floor, tilt your pelvis upward slightly.",
+              "Hold for 5 seconds, maintaining regular breathing, then return to start."
+            ],
+            "warnings": [
+              "Do not lift your hips off the floor (this is not a bridge).",
+              "Do not push with your legs; use your abdominal muscles."
+            ],
+            "commonMistakes": [
+              "Holding your breath.",
+              "Using leg muscles to push the back flat."
+            ],
+            "tags": [
+              "core-activation",
+              "gentle"
+            ]
+          },
+          {
+            "id": "glute_bridges",
+            "name": "Glute Bridges",
+            "category": "Strengthening",
+            "reps": "10 repetitions",
+            "sets": "3 sets",
+            "holdDuration": "3 seconds",
+            "daysPerWeek": "3-4",
+            "targetMuscles": [
+              "Gluteus Maximus",
+              "Hamstrings",
+              "Erector Spinae"
+            ],
+            "equipment": "Yoga Mat (optional)",
+            "instructions": [
+              "Lie on your back with knees bent and feet flat on the floor, hip-width apart.",
+              "Keep your arms relaxed at your sides.",
+              "Squeeze your glutes and press through your heels to lift your hips toward the ceiling until your knees, hips, and shoulders form a straight line.",
+              "Hold at the top for 3 seconds, then slowly lower your hips back down."
+            ],
+            "warnings": [
+              "Do not arch your lower back excessively at the top of the bridge.",
+              "If you feel cramping in the back of your thighs, reposition feet slightly."
+            ],
+            "commonMistakes": [
+              "Arching the lower back instead of squeezing the glutes.",
+              "Lifting the heels off the ground."
+            ],
+            "tags": [
+              "strengthening",
+              "glute-activation"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "knee",
+    "name": "Knee",
+    "description": "Stabilize the knee joint by strengthening the quadriceps, hamstrings, and hip alignment muscles.",
+    "iconName": "walk-outline",
+    "conditions": [
+      {
+        "id": "knee_stabilization",
+        "name": "Knee Strengthening & Stability",
+        "description": "Low-impact exercises designed to restore patellar tracking and build support around the joint.",
+        "exercises": [
+          {
+            "id": "quad_sets",
+            "name": "Quad Sets (Isometric Quad Contraction)",
+            "category": "Warmup",
+            "reps": "12 repetitions",
+            "sets": "3 sets",
+            "holdDuration": "5-8 seconds",
+            "daysPerWeek": "5-7",
+            "targetMuscles": [
+              "Quadriceps (specifically VMO)"
+            ],
+            "equipment": "Rolled-up towel",
+            "instructions": [
+              "Sit or lie down with your leg straight out in front of you.",
+              "Place a small rolled-up towel under your knee.",
+              "Tighten the thigh muscle (quadriceps) on top of your leg by pushing the back of your knee firmly down into the towel.",
+              "Your heel may lift slightly off the surface.",
+              "Hold the contraction, then slowly relax."
+            ],
+            "warnings": [
+              "Do not hold your breath.",
+              "Stop if you feel sharp kneecap pain."
+            ],
+            "commonMistakes": [
+              "Contracting the calf muscles instead of the thigh.",
+              "Rounding the spine forward."
+            ],
+            "tags": [
+              "isometric",
+              "knee-safe",
+              "post-op"
+            ]
+          },
+          {
+            "id": "straight_leg_raises",
+            "name": "Straight Leg Raises",
+            "category": "Strengthening",
+            "reps": "10 repetitions",
+            "sets": "3 sets",
+            "holdDuration": "2 seconds at top",
+            "daysPerWeek": "4-5",
+            "targetMuscles": [
+              "Rectus Femoris (Quadriceps)",
+              "Iliopsoas (Hip Flexors)"
+            ],
+            "equipment": "None",
+            "instructions": [
+              "Lie flat on your back on a comfortable surface.",
+              "Bend one knee at a 90-degree angle, placing that foot flat on the floor to support your back.",
+              "Keep the target leg fully straight.",
+              "Tighten your thigh muscles and slowly lift the straight leg about 12 inches off the ground (matching the height of the opposite knee).",
+              "Hold for 2 seconds, then slowly lower the leg back down."
+            ],
+            "warnings": [
+              "Do not lift the leg too high, which arches the lower back.",
+              "Ensure the knee of the lifting leg remains fully straight throughout."
+            ],
+            "commonMistakes": [
+              "Arching the lower back.",
+              "Bending the knee as the leg lifts."
+            ],
+            "tags": [
+              "strengthening",
+              "no-equipment"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hip",
+    "name": "Hip",
+    "description": "Improve hip joint range of motion, build lateral glute stability, and reduce pelvic tilting.",
+    "iconName": "shapes-outline",
+    "conditions": [
+      {
+        "id": "hip_mobility",
+        "name": "Hip Mobility & Alignment",
+        "description": "Exercises to restore flexibility, prevent hip stiffness, and strengthen the lateral pelvic stabilizers.",
+        "exercises": [
+          {
+            "id": "clamshells",
+            "name": "Clamshells",
+            "category": "Strengthening",
+            "reps": "12 repetitions per side",
+            "sets": "3 sets",
+            "holdDuration": "2 seconds",
+            "daysPerWeek": "3-4",
+            "targetMuscles": [
+              "Gluteus Medius",
+              "External Rotators of the Hip"
+            ],
+            "equipment": "Yoga Mat (optional)",
+            "instructions": [
+              "Lie on your side with your hips stacked and knees bent at a 90-degree angle.",
+              "Rest your head on your lower arm or a pillow.",
+              "Keep your feet glued together.",
+              "Slowly raise your top knee upward as far as you can without rotating your pelvis backward.",
+              "Hold at the top, then slowly lower back down."
+            ],
+            "warnings": [
+              "Do not let your top hip roll backward. Keep hips stacked vertically.",
+              "Keep the movement slow and isolated to the hip joint."
+            ],
+            "commonMistakes": [
+              "Rolling the spine and pelvis backward to raise the leg higher.",
+              "Moving too quickly."
+            ],
+            "tags": [
+              "strengthening",
+              "hip-stability"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wrist",
+    "name": "Wrist & Hand",
+    "description": "Restore grip strength, relieve carpal tunnel compression, and improve wrist flexor/extensor mobility.",
+    "iconName": "hand-left-outline",
+    "conditions": [
+      {
+        "id": "wrist_mobility",
+        "name": "Wrist Flexibility & Stretching",
+        "description": "Gentle stretching exercises targeting the forearm tendons to relieve wrist stiffness and hand tension.",
+        "exercises": [
+          {
+            "id": "wrist_extension_stretch",
+            "name": "Wrist Extensor Stretch",
+            "category": "Stretching",
+            "reps": "3 repetitions per side",
+            "sets": "2 sets",
+            "holdDuration": "20-30 seconds",
+            "daysPerWeek": "5-7",
+            "targetMuscles": [
+              "Forearm Extensors"
+            ],
+            "equipment": "None",
+            "instructions": [
+              "Extend your right arm straight out in front of you, with your palm facing down.",
+              "Use your left hand to gently pull your right hand downward, pointing your fingers toward the floor.",
+              "You should feel a stretch along the top of your forearm.",
+              "Hold for 20-30 seconds, then repeat with the other arm."
+            ],
+            "warnings": [
+              "Do not pull to the point of joint pinching.",
+              "Keep elbows straight but not locked."
+            ],
+            "commonMistakes": [
+              "Bending the elbow of the stretching arm.",
+              "Pulling too aggressively, causing pain."
+            ],
+            "tags": [
+              "flexibility",
+              "no-equipment",
+              "desk-friendly"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ankle",
+    "name": "Ankle",
+    "description": "Rebuild balance, reinforce ankle ligaments, and stretch tight calf muscles.",
+    "iconName": "foot-outline",
+    "conditions": [
+      {
+        "id": "ankle_sprain_rehab",
+        "name": "Ankle Stability & Sprain Recovery",
+        "description": "Progression of mobility and balance exercises designed to recover from mild sprains and prevent recurrent rolling.",
+        "exercises": [
+          {
+            "id": "ankle_circles",
+            "name": "Ankle Circles",
+            "category": "Warmup",
+            "reps": "15 repetitions each direction",
+            "sets": "2 sets",
+            "holdDuration": "Continuous movement",
+            "daysPerWeek": "5-7",
+            "targetMuscles": [
+              "Tibialis Anterior",
+              "Peroneals",
+              "Gastrocnemius"
+            ],
+            "equipment": "None",
+            "instructions": [
+              "Sit comfortably in a chair with your foot lifted off the floor.",
+              "Slowly trace a circle with your big toe, moving through your maximum comfortable range of motion.",
+              "Perform 15 circles clockwise, then 15 circles counter-clockwise.",
+              "Repeat with the opposite foot."
+            ],
+            "warnings": [
+              "Do not move your leg; isolate the movement completely to the ankle joint.",
+              "If you feel clicking with pain, reduce the circle size."
+            ],
+            "commonMistakes": [
+              "Moving the whole lower leg from the knee.",
+              "Moving too fast through stiff areas."
+            ],
+            "tags": [
+              "warmup",
+              "mobility",
+              "sitting"
+            ]
+          },
+          {
+            "id": "single_leg_balance",
+            "name": "Single Leg Balance",
+            "category": "Strengthening",
+            "reps": "3 repetitions per side",
+            "sets": "2 sets",
+            "holdDuration": "20-30 seconds",
+            "daysPerWeek": "4-5",
+            "targetMuscles": [
+              "Ankle Stabilizers",
+              "Soleus",
+              "Gastrocnemius"
+            ],
+            "equipment": "Wall or counter (for safety)",
+            "instructions": [
+              "Stand near a sturdy wall or countertop to grab if you lose balance.",
+              "Lift one foot off the ground, balancing on the target foot.",
+              "Try to stand completely still for 20-30 seconds without holding onto the wall.",
+              "Focus on keeping your hips level and stabilizing the standing ankle.",
+              "Repeat on the opposite leg."
+            ],
+            "warnings": [
+              "Always stand close to a surface you can hold for safety.",
+              "Ensure the floor is flat and non-slip."
+            ],
+            "commonMistakes": [
+              "Allowing the standing knee to lock completely.",
+              "Letting the non-weight-bearing leg cross over or touch the standing leg."
+            ],
+            "tags": [
+              "balance",
+              "stability",
+              "proprioception"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "leg",
+    "name": "Leg",
+    "description": "Improve flexibility in the hamstrings and calves to relieve pressure on the knees and hips.",
+    "iconName": "people-outline",
+    "conditions": [
+      {
+        "id": "leg_flexibility",
+        "name": "Lower Leg Flexibility",
+        "description": "Stretches for the lower extremity to ease tightness and prevent muscle cramping.",
+        "exercises": [
+          {
+            "id": "calf_stretch_wall",
+            "name": "Gastroc Calf Stretch (Wall-Assisted)",
+            "category": "Stretching",
+            "reps": "3 repetitions per leg",
+            "sets": "2 sets",
+            "holdDuration": "20-30 seconds",
+            "daysPerWeek": "5-7",
+            "targetMuscles": [
+              "Gastrocnemius",
+              "Achilles Tendon"
+            ],
+            "equipment": "Wall",
+            "instructions": [
+              "Stand facing a wall, about arm-length away. Place both hands on the wall.",
+              "Step your target foot back. Keep that back heel flat on the floor.",
+              "Bend your front knee while keeping the back leg straight, leaning forward into the wall.",
+              "Adjust the distance to feel a comfortable stretch in your upper calf.",
+              "Hold for 20-30 seconds, then swap sides."
+            ],
+            "warnings": [
+              "Keep the back heel pressed flat down. If it lifts, step closer.",
+              "Do not bounce during the stretch."
+            ],
+            "commonMistakes": [
+              "Lifting the back heel.",
+              "Arching the spine."
+            ],
+            "tags": [
+              "flexibility",
+              "no-equipment"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "full_body",
+    "name": "Full Body Mobility",
+    "description": "Gentle full-body movements to lubricate joints and keep overall physical mobility healthy.",
+    "iconName": "trail-sign-outline",
+    "conditions": [
+      {
+        "id": "daily_mobility_flow",
+        "name": "Daily Mobility Routine",
+        "description": "A quick sequence of full-body movements designed to ease general joint stiffness and improve postural alignment.",
+        "exercises": [
+          {
+            "id": "torso_twists_seated",
+            "name": "Seated Torso Twists",
+            "category": "Warmup",
+            "reps": "10 twists per side",
+            "sets": "2 sets",
+            "holdDuration": "2 seconds",
+            "daysPerWeek": "5-7",
+            "targetMuscles": [
+              "Obliques",
+              "Erector Spinae",
+              "Intercostals"
+            ],
+            "equipment": "Chair",
+            "instructions": [
+              "Sit tall in a chair, feet flat on the floor, shoulder-width apart.",
+              "Cross your arms over your chest.",
+              "Slowly rotate your upper body to the right, keeping your hips pointing forward.",
+              "Hold for 2 seconds at your comfortable end-point, return to center, and repeat to the left."
+            ],
+            "warnings": [
+              "Move slowly. Do not twist aggressively.",
+              "If you have a history of severe spinal disc injury, consult a physician before twisting."
+            ],
+            "commonMistakes": [
+              "Shifting the hips and knees instead of isolating the torso.",
+              "Twisting the head faster than the shoulders."
+            ],
+            "tags": [
+              "warmup",
+              "mobility",
+              "spine"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
