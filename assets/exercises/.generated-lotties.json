@@ -1,0 +1,38 @@
+{
+  "neck_range_of_motion": {
+    "generatedAt": "2026-06-03T12:19:48.902Z",
+    "hash": "ad2402b5b27b16c68cd5b132b45374a1"
+  },
+  "chin_tucks": {
+    "generatedAt": "2026-06-03T12:20:04.275Z",
+    "hash": "875fa70abad16eed8a617e06ec70a505"
+  },
+  "upper_trap_stretch": {
+    "generatedAt": "2026-06-03T12:20:26.783Z",
+    "hash": "4232a3b3c3ee64ca3d42feb49a76276b"
+  },
+  "head_rolls": {
+    "generatedAt": "2026-06-03T12:20:41.171Z",
+    "hash": "5bbf40d2d78c4436ad07f54d5c2b5b5e"
+  },
+  "shoulder_pendulum": {
+    "generatedAt": "2026-06-03T12:20:59.847Z",
+    "hash": "bd41d1282902bf1b1539ab8721ae5c9e"
+  },
+  "scapular_squeezes": {
+    "generatedAt": "2026-06-03T12:21:20.686Z",
+    "hash": "6271650b06ee61e8f67dc9934a2da2b8"
+  },
+  "shoulder_external_rotation_isometric": {
+    "generatedAt": "2026-06-03T12:21:43.853Z",
+    "hash": "3eca70309ab63ce531f9e07b7f61ef71"
+  },
+  "crossover_arm_stretch": {
+    "generatedAt": "2026-06-03T12:22:01.228Z",
+    "hash": "1229649fd93939f315100a0f8552c566"
+  },
+  "passive_internal_rotation": {
+    "generatedAt": "2026-06-03T12:22:24.857Z",
+    "hash": "340a95ec3c715de0d7ddd6d73a982848"
+  }
+}

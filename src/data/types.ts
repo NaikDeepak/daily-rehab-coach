@@ -12,6 +12,8 @@ export interface Exercise {
   warnings: string[];
   commonMistakes: string[];
   tags?: string[];
+  illustrationUri?: string;
+  animationUri?: string;
   metadata?: Record<string, any>;
 }
 

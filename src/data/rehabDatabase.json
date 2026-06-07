@@ -111,6 +111,47 @@
             ]
           }
         ]
+      },
+      {
+        "id": "cervical_spine_conditioning",
+        "name": "Cervical Spine Conditioning",
+        "description": "A program designed to improve the range of motion and flexibility of the cervical spine and upper trapezius muscles.",
+        "exercises": [
+          {
+            "id": "head_rolls",
+            "name": "Head Rolls",
+            "category": "Stretching",
+            "reps": "3 sets of 3",
+            "sets": "3 sets",
+            "daysPerWeek": "Daily",
+            "targetMuscles": [
+              "Cervical spine muscles",
+              "Trapezius"
+            ],
+            "equipment": "None",
+            "instructions": [
+              "Sit in a chair or stand with your weight evenly distributed on both feet.",
+              "Gently bring your chin toward your chest.",
+              "Roll your head to the right and turn so that your ear is over your shoulder. Hold for 5 seconds.",
+              "Gently roll your head back toward your chest and to the left. Turn your head so that your ear is over your left shoulder. Hold for 5 seconds.",
+              "Slowly roll your head back and in a clockwise circle three times.",
+              "Reverse directions and slow roll your head in a counterclockwise circle three times."
+            ],
+            "warnings": [
+              "You should feel this stretch all around your neck and into your upper back.",
+              "Do not shrug your shoulders up during this exercise."
+            ],
+            "commonMistakes": [
+              "Shrugging shoulders"
+            ],
+            "holdDuration": "5 seconds",
+            "tags": [
+              "stretching",
+              "no-equipment",
+              "flexibility"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -225,6 +266,586 @@
               "isometric",
               "strengthening",
               "stability"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rotator_cuff_shoulder_conditioning",
+        "name": "Rotator Cuff and Shoulder Conditioning Program",
+        "description": "This program aims to help individuals return to daily activities and sports after an injury or surgery, improve shoulder stability, relieve pain, prevent further injury, and restore range of motion and flexibility. It targets the deltoids, trapezius, rhomboids, teres muscles, supraspinatus, infraspinatus, subscapularis, biceps, and triceps.",
+        "exercises": [
+          {
+            "id": "shoulder_pendulum",
+            "name": "Pendulum",
+            "category": "Stretching",
+            "reps": "10 repetitions",
+            "sets": "2 sets",
+            "daysPerWeek": "5 to 6",
+            "targetMuscles": [
+              "Deltoids",
+              "Supraspinatus",
+              "Infraspinatus",
+              "Subscapularis"
+            ],
+            "equipment": "None",
+            "instructions": [
+              "Lean forward and place one hand on a counter or table for support. Let your other arm hang freely at your side.",
+              "Gently swing your arm forward and back.",
+              "Repeat the exercise moving your arm side-to-side.",
+              "Repeat again in a circular motion.",
+              "Repeat the entire sequence with the other arm."
+            ],
+            "warnings": [],
+            "commonMistakes": [
+              "rounding your back",
+              "locking your knees"
+            ],
+            "tags": [
+              "no-equipment",
+              "stretching",
+              "mobility"
+            ]
+          },
+          {
+            "id": "crossover_arm_stretch",
+            "name": "Crossover Arm Stretch",
+            "category": "Stretching",
+            "reps": "4 repetitions each side",
+            "sets": "1 set",
+            "daysPerWeek": "5 to 6",
+            "targetMuscles": [
+              "Posterior deltoid"
+            ],
+            "equipment": "None",
+            "instructions": [
+              "Relax your shoulders and gently pull one arm across your chest as far as possible, holding at your upper arm.",
+              "Hold the stretch for 30 seconds and then relax for 30 seconds.",
+              "Repeat with the other arm."
+            ],
+            "warnings": [
+              "Do not pull or put pressure on your elbow."
+            ],
+            "commonMistakes": [
+              "pulling on your elbow",
+              "putting pressure on your elbow"
+            ],
+            "holdDuration": "30 seconds",
+            "tags": [
+              "no-equipment",
+              "stretching",
+              "flexibility"
+            ]
+          },
+          {
+            "id": "passive_internal_rotation",
+            "name": "Passive Internal Rotation",
+            "category": "Stretching",
+            "reps": "4 repetitions each side",
+            "sets": "1 set",
+            "daysPerWeek": "5 to 6",
+            "targetMuscles": [
+              "Supraspinatus"
+            ],
+            "equipment": "Light stick, such as a yardstick",
+            "instructions": [
+              "Hold a stick behind your back with one hand, and lightly grasp the other end of the stick with your other hand.",
+              "Pull the stick horizontally as shown so that your shoulder is passively stretched to the point of feeling a pull without pain.",
+              "Hold for 30 seconds and then relax for 30 seconds.",
+              "Repeat on the other side."
+            ],
+            "warnings": [
+              "Do not lean over or twist to side while pulling the stick."
+            ],
+            "commonMistakes": [
+              "leaning over while pulling the stick",
+              "twisting to side while pulling the stick"
+            ],
+            "holdDuration": "30 seconds",
+            "tags": [
+              "equipment",
+              "stretching",
+              "flexibility",
+              "stick"
+            ]
+          },
+          {
+            "id": "passive_external_rotation",
+            "name": "Passive External Rotation",
+            "category": "Stretching",
+            "reps": "4 repetitions each side",
+            "sets": "1 set",
+            "daysPerWeek": "5 to 6",
+            "targetMuscles": [
+              "Infraspinatus",
+              "Teres minor"
+            ],
+            "equipment": "Light stick, such as a yardstick",
+            "instructions": [
+              "Grasp the stick with one hand and cup the other end of the stick with the other hand.",
+              "Keep the elbow of the shoulder you are stretching against the side of your body and push the stick horizontally as shown to the point of feeling a pull without pain.",
+              "Hold for 30 seconds and then relax for 30 seconds.",
+              "Repeat on the other side."
+            ],
+            "warnings": [
+              "Keep your hips facing forward and do not twist."
+            ],
+            "commonMistakes": [
+              "twisting your hips"
+            ],
+            "holdDuration": "30 seconds",
+            "tags": [
+              "equipment",
+              "stretching",
+              "flexibility",
+              "stick"
+            ]
+          },
+          {
+            "id": "sleeper_stretch",
+            "name": "Sleeper Stretch",
+            "category": "Stretching",
+            "reps": "4 repetitions",
+            "sets": "1 set",
+            "daysPerWeek": "Daily",
+            "targetMuscles": [
+              "Infraspinatus",
+              "Teres minor"
+            ],
+            "equipment": "None",
+            "instructions": [
+              "Lie on your side on a firm, flat surface with the affected shoulder under you and your arm bent, as shown. You can place your head on a pillow for comfort, if needed.",
+              "Use your unaffected arm to push your other arm down. Stop pressing down when you feel a stretch in the back of your affected shoulder.",
+              "Hold this position for 30 seconds, then relax your arm for 30 seconds."
+            ],
+            "warnings": [
+              "Do not bend your wrist or press down on your wrist."
+            ],
+            "commonMistakes": [
+              "bending your wrist",
+              "pressing down on your wrist"
+            ],
+            "holdDuration": "30 seconds",
+            "tags": [
+              "no-equipment",
+              "stretching",
+              "flexibility"
+            ]
+          },
+          {
+            "id": "standing_row",
+            "name": "Standing Row",
+            "category": "Strengthening",
+            "reps": "8 repetitions",
+            "sets": "3 sets",
+            "daysPerWeek": "3",
+            "targetMuscles": [
+              "Middle trapezius",
+              "Lower trapezius"
+            ],
+            "equipment": "Elastic stretch band (3-foot-long loop), doorknob or other stable object. Can progress to 3 sets of 12 repetitions. Can be performed on a weight machine.",
+            "instructions": [
+              "Make a 3-foot-long loop with the elastic band and tie the ends together. Attach the loop to a doorknob or other stable object.",
+              "Stand holding the band with your elbow bent and at your side, as shown in the start position.",
+              "Keep your arm close to your side and slowly pull your elbow straight back.",
+              "Slowly return to the start position and repeat."
+            ],
+            "warnings": [],
+            "commonMistakes": [
+              "not squeezing your shoulder blades together as you pull"
+            ],
+            "tags": [
+              "equipment",
+              "strengthening",
+              "resistance_band",
+              "trapezius"
+            ]
+          },
+          {
+            "id": "external_rotation_arm_abducted_90",
+            "name": "External Rotation With Arm Abducted 90°",
+            "category": "Strengthening",
+            "reps": "8 repetitions",
+            "sets": "3 sets",
+            "daysPerWeek": "3",
+            "targetMuscles": [
+              "Infraspinatus",
+              "Teres minor"
+            ],
+            "equipment": "Elastic stretch band (3-foot-long loop), doorknob or other stable object. Can progress to 3 sets of 12 repetitions. Can be performed on a weight machine.",
+            "instructions": [
+              "Make a 3-foot-long loop with the elastic band and tie the ends together. Attach the loop to a doorknob or other stable object.",
+              "Stand holding the band with your elbow bent 90° and raised to shoulder-height, as shown in the start position.",
+              "Keeping your shoulder and elbow level, slowly raise your hand until it is in line with your head.",
+              "Slowly return to the start position and repeat."
+            ],
+            "warnings": [],
+            "commonMistakes": [
+              "elbow not staying in line with shoulder"
+            ],
+            "tags": [
+              "equipment",
+              "strengthening",
+              "resistance_band",
+              "rotator_cuff"
+            ]
+          },
+          {
+            "id": "internal_rotation_band",
+            "name": "Internal Rotation (Band)",
+            "category": "Strengthening",
+            "reps": "8 repetitions",
+            "sets": "3 sets",
+            "daysPerWeek": "3",
+            "targetMuscles": [
+              "Pectoralis",
+              "Subscapularis"
+            ],
+            "equipment": "Elastic stretch band (3-foot-long loop), doorknob or other stable object. Can progress to 3 sets of 12 repetitions. Can be performed on a weight machine.",
+            "instructions": [
+              "Make a 3-foot-long loop with the elastic band and tie the ends together. Attach the loop to a doorknob or other stable object.",
+              "Stand holding the band with your elbow bent and at your side, as shown in the start position.",
+              "Keep your elbow close to your side and bring your arm across your body.",
+              "Slowly return to the start position and repeat."
+            ],
+            "warnings": [],
+            "commonMistakes": [
+              "elbow not pressed into side"
+            ],
+            "tags": [
+              "equipment",
+              "strengthening",
+              "resistance_band",
+              "rotator_cuff"
+            ]
+          },
+          {
+            "id": "external_rotation_band",
+            "name": "External Rotation (Band)",
+            "category": "Strengthening",
+            "reps": "8 repetitions",
+            "sets": "3 sets",
+            "daysPerWeek": "3",
+            "targetMuscles": [
+              "Infraspinatus",
+              "Teres minor",
+              "Posterior deltoid"
+            ],
+            "equipment": "Elastic stretch band (3-foot-long loop), doorknob or other stable object. Can progress to 3 sets of 12 repetitions. Can be performed on a weight machine.",
+            "instructions": [
+              "Make a 3-foot-long loop with the elastic band and tie the ends together. Attach the loop to a doorknob or other stable object.",
+              "Stand holding the band with your elbow bent and at your side, as shown in the start position.",
+              "Keeping your elbow close to your side, slowly rotate your arm outward.",
+              "Slowly return to the start position and repeat."
+            ],
+            "warnings": [],
+            "commonMistakes": [
+              "not squeezing your shoulder blades together when you pull your elbow back"
+            ],
+            "tags": [
+              "equipment",
+              "strengthening",
+              "resistance_band",
+              "rotator_cuff"
+            ]
+          },
+          {
+            "id": "elbow_flexion_bicep_curl",
+            "name": "Elbow Flexion",
+            "category": "Strengthening",
+            "reps": "8 repetitions",
+            "sets": "3 sets",
+            "daysPerWeek": "3",
+            "targetMuscles": [
+              "Biceps",
+              "Brachialis"
+            ],
+            "equipment": "Weight (start with 1-5 to 10 pounds, progress in 1-pound increments).",
+            "instructions": [
+              "Stand tall with your weight evenly distributed over both feet.",
+              "Keep your elbow close to your side and slowly bring the weight up toward your shoulder as shown.",
+              "Hold for 2 seconds.",
+              "Slowly return to the starting position and repeat."
+            ],
+            "warnings": [
+              "Do not do the exercise too quickly or swing your arm."
+            ],
+            "commonMistakes": [
+              "doing the exercise too quickly",
+              "swinging your arm"
+            ],
+            "holdDuration": "2 seconds",
+            "tags": [
+              "equipment",
+              "strengthening",
+              "weights",
+              "biceps"
+            ]
+          },
+          {
+            "id": "elbow_extension_tricep_extension",
+            "name": "Elbow Extension",
+            "category": "Strengthening",
+            "reps": "8 repetitions",
+            "sets": "3 sets",
+            "daysPerWeek": "3",
+            "targetMuscles": [
+              "Triceps"
+            ],
+            "equipment": "Weight (start with 1-5 pounds, progress in 1-pound increments).",
+            "instructions": [
+              "Stand tall with your weight evenly distributed over both feet.",
+              "Raise your arm and bend your elbow with the weight behind your head. Support your arm by placing your opposite hand on your upper arm.",
+              "Slowly straighten your elbow and bring the weight overhead.",
+              "Hold for 2 seconds.",
+              "Slowly lower your arm back down behind your head and repeat."
+            ],
+            "warnings": [
+              "Keep your abdominal muscles tight and do not arch your back."
+            ],
+            "commonMistakes": [
+              "arching your back",
+              "not keeping abdominal muscles tight"
+            ],
+            "holdDuration": "2 seconds",
+            "tags": [
+              "equipment",
+              "strengthening",
+              "weights",
+              "triceps"
+            ]
+          },
+          {
+            "id": "trapezius_strengthening_dumbbell_raise",
+            "name": "Trapezius Strengthening",
+            "category": "Strengthening",
+            "reps": "20 repetitions",
+            "sets": "3 sets",
+            "daysPerWeek": "3 to 5",
+            "targetMuscles": [
+              "Middle deltoid",
+              "Posterior deltoid",
+              "Supraspinatus",
+              "Middle trapezius"
+            ],
+            "equipment": "Light weight (begin with 2-3 pounds, max 5-7 pounds). Bench or chair.",
+            "instructions": [
+              "Place your knee on a bench or chair and lean forward so that your hand reaches the bench and helps support your weight. Your other hand is at your side, palm facing your body.",
+              "Slowly raise your arm, rotating your hand to the thumbs-up position and stopping when your hand is shoulder height, with your arm parallel to the floor.",
+              "Slowly lower your arm to the original position to a count of 5."
+            ],
+            "warnings": [
+              "Use a weight that makes the last few repetitions difficult, but pain-free."
+            ],
+            "commonMistakes": [
+              "exercising with pain"
+            ],
+            "tags": [
+              "equipment",
+              "strengthening",
+              "weights",
+              "trapezius",
+              "deltoid",
+              "rotator_cuff"
+            ]
+          },
+          {
+            "id": "scapula_setting_prone",
+            "name": "Scapula Setting",
+            "category": "Strengthening",
+            "reps": "10 repetitions",
+            "sets": "1 set",
+            "daysPerWeek": "3",
+            "targetMuscles": [
+              "Middle trapezius",
+              "Serratus"
+            ],
+            "equipment": "None",
+            "instructions": [
+              "Lie on your stomach with your arms by your sides. Place a pillow under your forehead for comfort, if required.",
+              "Gently draw your shoulder blades together and down your back as far as possible.",
+              "Ease about halfway off from this position and hold for 10 seconds.",
+              "Relax and repeat 10 times."
+            ],
+            "warnings": [
+              "Do not tense up in your neck."
+            ],
+            "commonMistakes": [
+              "tensing up your neck"
+            ],
+            "holdDuration": "10 seconds",
+            "tags": [
+              "no-equipment",
+              "strengthening",
+              "scapular_stability",
+              "isometric"
+            ]
+          },
+          {
+            "id": "scapular_retraction_protraction_prone",
+            "name": "Scapular Retraction/Protraction",
+            "category": "Strengthening",
+            "reps": "10 repetitions",
+            "sets": "2 sets",
+            "daysPerWeek": "3",
+            "targetMuscles": [
+              "Middle trapezius",
+              "Serratus"
+            ],
+            "equipment": "Weight (1-5 pounds). Table or bed.",
+            "instructions": [
+              "Lie on your stomach on a table or bed with your injured arm hanging over the side.",
+              "Keep your elbow straight and lift the weight slowly by squeezing your shoulder blade toward the opposite side as far as possible.",
+              "Return slowly to the starting position and repeat."
+            ],
+            "warnings": [
+              "Do not shrug your shoulder toward your ear."
+            ],
+            "commonMistakes": [
+              "shrugging your shoulder toward your ear"
+            ],
+            "tags": [
+              "equipment",
+              "strengthening",
+              "weights",
+              "scapular_stability"
+            ]
+          },
+          {
+            "id": "bent_over_horizontal_abduction_prone",
+            "name": "Bent-Over Horizontal Abduction",
+            "category": "Strengthening",
+            "reps": "8 repetitions",
+            "sets": "3 sets",
+            "daysPerWeek": "3",
+            "targetMuscles": [
+              "Middle trapezius",
+              "Lower trapezius",
+              "Infraspinatus",
+              "Teres minor",
+              "Posterior deltoid"
+            ],
+            "equipment": "Weight (1-5 pounds). Table or bed.",
+            "instructions": [
+              "Lie on your stomach on a table or bed with your injured arm hanging over the side.",
+              "Keep your arm straight and slowly raise it up to eye level.",
+              "Slowly lower it back to the starting position and repeat."
+            ],
+            "warnings": [
+              "Control the movement as you lower the weight."
+            ],
+            "commonMistakes": [
+              "losing control while lowering the weight"
+            ],
+            "tags": [
+              "equipment",
+              "strengthening",
+              "weights",
+              "trapezius",
+              "deltoid",
+              "rotator_cuff"
+            ]
+          },
+          {
+            "id": "supine_internal_external_rotation",
+            "name": "Internal and External Rotation (Supine)",
+            "category": "Strengthening",
+            "reps": "20 repetitions",
+            "sets": "3 sets",
+            "daysPerWeek": "3 to 5",
+            "targetMuscles": [
+              "Anterior deltoid",
+              "Pectoralis",
+              "Subscapularis",
+              "Latissimus",
+              "Posterior deltoid",
+              "Infraspinatus",
+              "Teres minor"
+            ],
+            "equipment": "Light weight (begin with 2-3 pounds, max 5-10 pounds).",
+            "instructions": [
+              "Lie on your back on a flat surface.",
+              "Extend your arm straight out from the shoulder and bend the elbow 90° so that your fingers are pointed up.",
+              "Keeping your elbow bent and on the floor, slowly move your arm in the arc shown. Bring your elbow down to a 45° angle if you experience pain at 90°."
+            ],
+            "warnings": [
+              "Use a weight that makes the last few repetitions difficult, but pain-free.",
+              "Bring your elbow down to a 45° angle if you experience pain at 90°."
+            ],
+            "commonMistakes": [
+              "exercising with pain"
+            ],
+            "tags": [
+              "equipment",
+              "strengthening",
+              "weights",
+              "rotator_cuff",
+              "deltoid",
+              "pectoralis"
+            ]
+          },
+          {
+            "id": "side_lying_external_rotation",
+            "name": "External Rotation (Side-Lying)",
+            "category": "Strengthening",
+            "reps": "10 repetitions",
+            "sets": "2 sets",
+            "daysPerWeek": "3",
+            "targetMuscles": [
+              "Infraspinatus",
+              "Teres minor",
+              "Posterior deltoid"
+            ],
+            "equipment": "Weight (1-2 pounds, max 5-10 pounds). Firm, flat surface.",
+            "instructions": [
+              "Lie on your side on a firm, flat surface with your unaffected arm under you, cradling your head.",
+              "Hold your injured arm against your side as shown, with your elbow bent at a 90° angle.",
+              "Keep your elbow against your side and slowly rotate your arm at the shoulder, raising the weight to a vertical position.",
+              "Slowly lower the weight to the starting position to a count of 5."
+            ],
+            "warnings": [
+              "Do not let your body roll back as you raise the weight."
+            ],
+            "commonMistakes": [
+              "letting your body roll back as you raise the weight"
+            ],
+            "tags": [
+              "equipment",
+              "strengthening",
+              "weights",
+              "rotator_cuff",
+              "deltoid"
+            ]
+          },
+          {
+            "id": "side_lying_internal_rotation",
+            "name": "Internal Rotation (Side-Lying)",
+            "category": "Strengthening",
+            "reps": "10 repetitions",
+            "sets": "2 sets",
+            "daysPerWeek": "3",
+            "targetMuscles": [
+              "Subscapularis",
+              "Teres major"
+            ],
+            "equipment": "Weight (1-2 pounds, max 5-10 pounds). Firm, flat surface, pillow.",
+            "instructions": [
+              "Lie on a firm, flat surface on the side of your affected arm. Place a pillow or folded cloth under your head to keep your spine straight.",
+              "Hold your injured arm against your side as shown, with your elbow bent at a 90° angle.",
+              "Keep your elbow bent and against your body and slowly rotate your arm at the shoulder, raising the weight to a vertical position.",
+              "Slowly lower the weight to the starting position."
+            ],
+            "warnings": [
+              "Do not let your body roll back as you raise the weight."
+            ],
+            "commonMistakes": [
+              "letting your body roll back as you raise the weight"
+            ],
+            "tags": [
+              "equipment",
+              "strengthening",
+              "weights",
+              "rotator_cuff"
             ]
           }
         ]
@@ -695,6 +1316,395 @@
               "warmup",
               "mobility",
               "spine"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "back",
+    "name": "Back",
+    "description": "Exercises targeting the muscles of the middle and lower back, including extensors and lumborum, to improve flexibility, strength, and posture.",
+    "iconName": "body-outline",
+    "conditions": [
+      {
+        "id": "spinal_flexibility_and_strength",
+        "name": "Spinal Flexibility and Strength",
+        "description": "Focuses on enhancing the flexibility and strength of the back muscles, particularly the quadratus lumborum and erector spinae.",
+        "exercises": [
+          {
+            "id": "kneeling_back_extension",
+            "name": "Kneeling Back Extension",
+            "category": "Stretching",
+            "reps": "10 repetitions",
+            "sets": "1 set",
+            "daysPerWeek": "Daily",
+            "targetMuscles": [
+              "Quadratus lumborum",
+              "Erector spinae"
+            ],
+            "equipment": "None",
+            "instructions": [
+              "Begin on your hands and knees with your shoulders positioned over your hands.",
+              "Rock forward onto your arms, round your shoulders and allow your low back to drop toward the floor. Hold for 5 seconds.",
+              "Rock backward and sit your buttocks as close to your heels as possible. Extend your arms and hold for 5 seconds."
+            ],
+            "warnings": [
+              "You should feel this stretch in your lower back and your abdominals.",
+              "Look down on the floor to keep your neck in alignment with your spine."
+            ],
+            "commonMistakes": [
+              "Poor neck alignment"
+            ],
+            "holdDuration": "5 seconds",
+            "tags": [
+              "stretching",
+              "no-equipment",
+              "flexibility"
+            ]
+          },
+          {
+            "id": "modified_seat_side_straddle",
+            "name": "Modified Seat Side Straddle",
+            "category": "Stretching",
+            "reps": "10 each side",
+            "sets": "1 set",
+            "daysPerWeek": "Daily",
+            "targetMuscles": [
+              "Hamstrings",
+              "Back extensors",
+              "Erector spinae"
+            ],
+            "equipment": "None",
+            "instructions": [
+              "Sit on the floor with one leg extended to the side and the other leg bent.",
+              "Keep your back straight and bend from your hips toward the foot of your straight leg. Reach your hands toward your toes and hold for 5 seconds.",
+              "Slowly round your spine and bring your hands to your shin or ankle. Bring your head down as close to your knee as possible.",
+              "Hold for 30 seconds and then relax for 30 seconds.",
+              "Repeat on the other side. Repeat the sequence 10 times."
+            ],
+            "warnings": [
+              "You should feel this stretch in the back of your thighs and into your lower and middle back.",
+              "Keep your extended leg straight as you bring your head down."
+            ],
+            "commonMistakes": [
+              "Bending the extended leg"
+            ],
+            "holdDuration": "5 seconds (straight back), 30 seconds (rounded spine)",
+            "tags": [
+              "stretching",
+              "no-equipment",
+              "flexibility"
+            ]
+          },
+          {
+            "id": "bird_dog",
+            "name": "Bird Dog",
+            "category": "Strengthening",
+            "reps": "5 repetitions (each side)",
+            "sets": "1 set",
+            "daysPerWeek": "Daily",
+            "targetMuscles": [
+              "Back extensors",
+              "Erector spinae",
+              "Gluteal muscles"
+            ],
+            "equipment": "None",
+            "instructions": [
+              "Begin on your hands and knees with your shoulders positioned over your hands and your hips directly over your knees.",
+              "Tighten your abdominal muscles and raise one arm straight out to shoulder-height and level with your body. Hold until you feel balanced.",
+              "Slowly lift and extend the opposite leg straight out from your hip.",
+              "Tighten the muscles in your buttocks and thigh, and hold this position for 15 seconds.",
+              "Slowly return to the start position and repeat with the opposite arm and leg."
+            ],
+            "warnings": [
+              "You should feel this exercise in your lower back and into your buttocks.",
+              "Keep your stomach muscles tight and your back flat to stay balanced."
+            ],
+            "commonMistakes": [
+              "Arching the back",
+              "Losing balance"
+            ],
+            "holdDuration": "15 seconds",
+            "tags": [
+              "strengthening",
+              "no-equipment",
+              "balance",
+              "core-stability"
+            ]
+          },
+          {
+            "id": "hip_bridge",
+            "name": "Hip Bridge",
+            "category": "Strengthening",
+            "reps": "5 repetitions",
+            "sets": "1 set",
+            "daysPerWeek": "Daily",
+            "targetMuscles": [
+              "Lower back extensor",
+              "Erector spinae",
+              "Gluteal muscles",
+              "Hamstrings"
+            ],
+            "equipment": "None",
+            "instructions": [
+              "Lie on your back on the floor with your arms at your sides, your knees bent, and your feet flat on the floor.",
+              "Tighten your abdominal and gluteal muscles and lift your pelvis so your body is in a straight line from your shoulders to your knees.",
+              "Hold this position for 15 seconds.",
+              "Slowly return to the start position and repeat."
+            ],
+            "warnings": [
+              "You should feel this exercise in your lower back, buttocks, and back of your thigh.",
+              "Center your weight over your shoulder blades. Do not tense up your neck."
+            ],
+            "commonMistakes": [
+              "Tensing the neck",
+              "Not engaging glutes/abs properly"
+            ],
+            "holdDuration": "15 seconds",
+            "tags": [
+              "strengthening",
+              "no-equipment",
+              "glutes",
+              "hamstrings"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lower-back",
+    "name": "Lower Back",
+    "description": "Specific exercises designed to improve flexibility and strength in the lower back region, including the quadratus lumborum.",
+    "iconName": "body-outline",
+    "conditions": [
+      {
+        "id": "lower_back_flexibility_and_strength",
+        "name": "Lower Back Flexibility and Strength",
+        "description": "A program focused on increasing the range of motion and strengthening the muscles supporting the lower back and pelvis.",
+        "exercises": [
+          {
+            "id": "knee_to_chest",
+            "name": "Knee to Chest",
+            "category": "Stretching",
+            "reps": "3 sets of 10",
+            "sets": "3 sets",
+            "daysPerWeek": "Daily",
+            "targetMuscles": [
+              "Quadratus lumborum"
+            ],
+            "equipment": "None",
+            "instructions": [
+              "Lie on your back on the floor.",
+              "Lift one leg and bring your knee toward your chest. Grasp your knee or shin and pull your leg in as far as it will go.",
+              "Tighten your abdominals and press your spine to the floor. Hold for 5 seconds.",
+              "Repeat on the other side, then pull both legs in together. Repeat the sequence 10 times."
+            ],
+            "warnings": [
+              "You should feel this stretch in your lower back, as well as in the front of your hip and inner thigh.",
+              "Keep your spine aligned to the floor throughout the sequence."
+            ],
+            "commonMistakes": [
+              "Arching the spine off the floor"
+            ],
+            "holdDuration": "5 seconds",
+            "tags": [
+              "stretching",
+              "no-equipment",
+              "flexibility"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "core",
+    "name": "Core",
+    "description": "Exercises to strengthen the abdominal and oblique muscles, vital for spinal stability and overall body support.",
+    "iconName": "fitness-outline",
+    "conditions": [
+      {
+        "id": "core_stabilization_and_strength",
+        "name": "Core Stabilization and Strength",
+        "description": "A comprehensive program to enhance the strength and stability of the core muscles, including abdominals and obliques, for spinal protection.",
+        "exercises": [
+          {
+            "id": "sitting_rotation_stretch",
+            "name": "Sitting Rotation Stretch",
+            "category": "Stretching",
+            "reps": "2 sets of 4 (each side)",
+            "sets": "2 sets",
+            "daysPerWeek": "Daily",
+            "targetMuscles": [
+              "Piriformis",
+              "External oblique rotators",
+              "Internal oblique rotators"
+            ],
+            "equipment": "None",
+            "instructions": [
+              "Sit on the floor with both legs straight out in front of you. Cross one leg over the other.",
+              "Slowly twist toward your bent leg, putting your hand behind you for support.",
+              "Place your opposite arm on the side of your bent thigh and use it to help you twist further.",
+              "Look over your shoulder and hold the stretch for 30 seconds. Slowly come back to center.",
+              "Repeat on the other side. Repeat the entire sequence 4 times."
+            ],
+            "warnings": [
+              "You should feel this stretch in your buttocks, as well as at your sides.",
+              "Sit up tall and keep your sit bones pressed into the floor throughout the stretch."
+            ],
+            "commonMistakes": [
+              "Slouching",
+              "Lifting sit bones off the floor"
+            ],
+            "holdDuration": "30 seconds",
+            "tags": [
+              "stretching",
+              "no-equipment",
+              "obliques",
+              "flexibility"
+            ]
+          },
+          {
+            "id": "plank",
+            "name": "Plank",
+            "category": "Strengthening",
+            "reps": "5 repetitions",
+            "sets": "1 set",
+            "daysPerWeek": "Daily",
+            "targetMuscles": [
+              "Back extensors",
+              "Erector spinae",
+              "Quadratus lumborum",
+              "Abdominals",
+              "Gluteal muscles"
+            ],
+            "equipment": "None",
+            "instructions": [
+              "Lie on your stomach with your forearms on the floor and your elbows directly below your shoulders.",
+              "Tighten your abdominal muscles and lift your hips off of the floor.",
+              "Squeeze your gluteal muscles and lift your knees off of the floor.",
+              "Keep your body straight and hold for 30 seconds. If you cannot hold this position, bring your knees back to the floor and hold with just your hips lifted.",
+              "Slowly return to the start position and rest 30 seconds. Repeat."
+            ],
+            "warnings": [
+              "You should feel this exercise in your middle to lower back, abdominals, and gluteal muscles.",
+              "Do not let your pelvis sag toward the floor. Keep your stomach muscles tight."
+            ],
+            "commonMistakes": [
+              "Sagging hips",
+              "Arching the back"
+            ],
+            "holdDuration": "30 seconds",
+            "tags": [
+              "strengthening",
+              "isometric",
+              "no-equipment",
+              "core-stability"
+            ]
+          },
+          {
+            "id": "modified_side_plank",
+            "name": "Modified Side Plank",
+            "category": "Strengthening",
+            "reps": "5 repetitions (each side)",
+            "sets": "1 set",
+            "daysPerWeek": "Daily",
+            "targetMuscles": [
+              "Quadratus lumborum",
+              "External oblique rotators",
+              "Internal oblique rotators"
+            ],
+            "equipment": "None",
+            "instructions": [
+              "Lie on your side on the floor with your bottom leg slightly bent and top leg straight. Your elbow should be directly under your shoulder with your forearm extended on the floor in front of you.",
+              "Tighten your abdominal muscles and raise your hip off of the floor.",
+              "If you can, straighten your bottom leg and lift your knee off of the floor as shown.",
+              "Keep your body straight and hold this position for 15 seconds.",
+              "Slowly return to the start position and repeat on the other side."
+            ],
+            "warnings": [
+              "You should feel this exercise in your lower back, waist, and abdominals.",
+              "Keep neck in alignment with your spine and do not shrug your shoulder up to your ear.",
+              "Do not let your elbow fall behind your body; keep it directly under your shoulder."
+            ],
+            "commonMistakes": [
+              "Shrugging shoulders",
+              "Poor neck alignment",
+              "Elbow out of alignment"
+            ],
+            "holdDuration": "15 seconds",
+            "tags": [
+              "strengthening",
+              "isometric",
+              "no-equipment",
+              "obliques",
+              "core-stability"
+            ]
+          },
+          {
+            "id": "abdominal_bracing",
+            "name": "Abdominal Bracing",
+            "category": "Strengthening",
+            "reps": "5 repetitions",
+            "sets": "1 set",
+            "daysPerWeek": "Daily",
+            "targetMuscles": [
+              "Abdominals"
+            ],
+            "equipment": "None",
+            "instructions": [
+              "Lie on your back on the floor with your knees bent and arms at your sides.",
+              "Tighten your abdominal muscles so that your stomach pulls away from your waistband (toward the floor).",
+              "Hold this position for 15 seconds."
+            ],
+            "warnings": [
+              "You should feel this exercise in your stomach muscles.",
+              "Flatten your lower back into the floor."
+            ],
+            "commonMistakes": [
+              "Arching the lower back"
+            ],
+            "holdDuration": "15 seconds",
+            "tags": [
+              "strengthening",
+              "isometric",
+              "no-equipment",
+              "core-stability"
+            ]
+          },
+          {
+            "id": "abdominal_crunch",
+            "name": "Abdominal Crunch",
+            "category": "Strengthening",
+            "reps": "2 sets of 10",
+            "sets": "2 sets",
+            "daysPerWeek": "Daily",
+            "targetMuscles": [
+              "Abdominals"
+            ],
+            "equipment": "None",
+            "instructions": [
+              "Lie on your back on the floor with your knees bent and hands at the back of your head with your elbows open wide.",
+              "Tighten your abdominal muscles and lift your head and shoulder blades off of the floor.",
+              "Keep your back flat to the floor and hold for 2 seconds.",
+              "Slowly lower and repeat."
+            ],
+            "warnings": [
+              "You should feel this exercise in your stomach muscles.",
+              "Relax your neck and do not pull on your head with your hands."
+            ],
+            "commonMistakes": [
+              "Tensing the neck",
+              "Pulling on the head",
+              "Arching the back"
+            ],
+            "holdDuration": "2 seconds",
+            "tags": [
+              "strengthening",
+              "no-equipment"
             ]
           }
         ]

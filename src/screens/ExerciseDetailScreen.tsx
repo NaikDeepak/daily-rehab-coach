@@ -8,11 +8,13 @@ import {
 } from 'react-native';
 import { NativeStackScreenProps } from '@react-navigation/native-stack';
 import { Ionicons } from '@expo/vector-icons';
+import LottieView from 'lottie-react-native';
 
 import { RehabStackParamList } from '../navigation/types';
 import { rehabDatabase } from '../data/rehabDatabase';
 import { theme } from '../styles/theme';
 import { useRehabStore, getLocalDateString } from '../store/useRehabStore';
+import { exerciseAnimations } from '../data/exerciseAnimations';
 import MedicalDisclaimer from '../components/common/MedicalDisclaimer';
 
 type Props = NativeStackScreenProps<RehabStackParamList, 'ExerciseDetail'>;
@@ -48,6 +50,7 @@ export default function ExerciseDetailScreen({ route, navigation }: Props) {
   const todayStr = getLocalDateString();
   const isCompleted = (completedExercisesByDate[todayStr] || []).includes(exercise.id);
   const isFavorite = favorites.includes(exercise.id);
+  const animationSource = exerciseAnimations[exercise.id as keyof typeof exerciseAnimations];
 
   const handleToggleComplete = () => {
     if (isCompleted) {
@@ -81,6 +84,18 @@ export default function ExerciseDetailScreen({ route, navigation }: Props) {
             </TouchableOpacity>
           </View>
         </View>
+
+        {/* Lottie Animation Player */}
+        {animationSource ? (
+          <View style={styles.animationContainer}>
+            <LottieView
+              source={animationSource}
+              autoPlay
+              loop
+              style={styles.lottiePlayer}
+            />
+          </View>
+        ) : null}
 
         {/* Quick Specs Grid */}
         <View style={styles.specsGrid}>
@@ -401,5 +416,21 @@ const styles = StyleSheet.create({
     fontSize: theme.typography.sizes.bodyLarge,
     color: theme.colors.error,
     fontWeight: theme.typography.weights.bold,
+  },
+  animationContainer: {
+    width: '100%',
+    height: 250,
+    backgroundColor: '#FFFFFF',
+    borderRadius: theme.borderRadius.lg,
+    borderWidth: 1,
+    borderColor: theme.colors.border,
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginBottom: theme.spacing.lg,
+    overflow: 'hidden',
+  },
+  lottiePlayer: {
+    width: '100%',
+    height: '100%',
   },
 });

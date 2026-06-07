@@ -1,0 +1,227 @@
+{
+  "neck_range_of_motion": {
+    "generatedAt": "2026-06-03T10:12:29.828Z",
+    "frameCount": 3,
+    "hash": "522b1c8468416ba132d08092211301a7"
+  },
+  "chin_tucks": {
+    "generatedAt": "2026-06-03T10:13:00.209Z",
+    "frameCount": 3,
+    "hash": "68ecf98ee0aa7189381dc6a854885875"
+  },
+  "upper_trap_stretch": {
+    "generatedAt": "2026-06-03T10:13:29.700Z",
+    "frameCount": 3,
+    "hash": "1bb79d81fb4614a7fceb4c21d5c7edb6"
+  },
+  "head_rolls": {
+    "generatedAt": "2026-06-03T10:13:58.186Z",
+    "frameCount": 3,
+    "hash": "a42df5c94b825fedd81bc93c0b00bb6c"
+  },
+  "shoulder_pendulum": {
+    "generatedAt": "2026-06-03T10:14:31.024Z",
+    "frameCount": 3,
+    "hash": "a174d048dad4683d23dc114d5bb73361"
+  },
+  "scapular_squeezes": {
+    "generatedAt": "2026-06-03T10:15:00.017Z",
+    "frameCount": 3,
+    "hash": "36a6c8f92098e6d3bf0d7e5155a1f205"
+  },
+  "shoulder_external_rotation_isometric": {
+    "generatedAt": "2026-06-03T10:15:58.503Z",
+    "frameCount": 3,
+    "hash": "fd242fdca9f865083af0415a3b034623"
+  },
+  "crossover_arm_stretch": {
+    "generatedAt": "2026-06-03T10:16:29.249Z",
+    "frameCount": 3,
+    "hash": "fde8a35c3204dc5345a9fca66e5a6b11"
+  },
+  "passive_internal_rotation": {
+    "generatedAt": "2026-06-03T10:17:01.003Z",
+    "frameCount": 3,
+    "hash": "67c4354985d938f48c87ecb52ea4cf76"
+  },
+  "passive_external_rotation": {
+    "generatedAt": "2026-06-03T10:17:30.617Z",
+    "frameCount": 3,
+    "hash": "aca52b3f11faa87d255174af60ce8729"
+  },
+  "sleeper_stretch": {
+    "generatedAt": "2026-06-03T10:18:06.768Z",
+    "frameCount": 3,
+    "hash": "1753d63b5060c736d60f2ffa9da5d865"
+  },
+  "standing_row": {
+    "generatedAt": "2026-06-03T10:18:35.902Z",
+    "frameCount": 3,
+    "hash": "182d62b5af8732b23db8ffa8e7ebc83c"
+  },
+  "external_rotation_arm_abducted_90": {
+    "generatedAt": "2026-06-03T10:19:06.401Z",
+    "frameCount": 3,
+    "hash": "92529b8ef723fa20b7a1f15da77eb439"
+  },
+  "internal_rotation_band": {
+    "generatedAt": "2026-06-03T10:19:39.909Z",
+    "frameCount": 3,
+    "hash": "c33c6eae1c1d8cac2c795d4c5d978024"
+  },
+  "external_rotation_band": {
+    "generatedAt": "2026-06-03T10:20:13.549Z",
+    "frameCount": 3,
+    "hash": "1475883685fef7536ebcfdeec3a6a565"
+  },
+  "elbow_flexion_bicep_curl": {
+    "generatedAt": "2026-06-03T10:20:47.486Z",
+    "frameCount": 3,
+    "hash": "b1ffc615e45f675dcfa37106800507a8"
+  },
+  "elbow_extension_tricep_extension": {
+    "generatedAt": "2026-06-03T10:21:19.357Z",
+    "frameCount": 3,
+    "hash": "e4bb6f6f0d8ea094ba83f31effe98061"
+  },
+  "trapezius_strengthening_dumbbell_raise": {
+    "generatedAt": "2026-06-03T10:21:51.453Z",
+    "frameCount": 3,
+    "hash": "40d929bd234c9ec98b39725f6bfa0fda"
+  },
+  "scapula_setting_prone": {
+    "generatedAt": "2026-06-03T10:22:23.126Z",
+    "frameCount": 3,
+    "hash": "417c53e65d82fce7716c6059e4caef15"
+  },
+  "scapular_retraction_protraction_prone": {
+    "generatedAt": "2026-06-03T10:22:54.906Z",
+    "frameCount": 3,
+    "hash": "4805d209bc7ece9eb10794239e356c57"
+  },
+  "bent_over_horizontal_abduction_prone": {
+    "generatedAt": "2026-06-03T10:23:24.150Z",
+    "frameCount": 3,
+    "hash": "ebb22b5d4fe98ea1cc6822bf1c206ec3"
+  },
+  "supine_internal_external_rotation": {
+    "generatedAt": "2026-06-03T10:24:05.973Z",
+    "frameCount": 3,
+    "hash": "b55eb3c8af9b446d7f19138a1f21d12a"
+  },
+  "side_lying_external_rotation": {
+    "generatedAt": "2026-06-03T10:24:36.870Z",
+    "frameCount": 3,
+    "hash": "eb8011fdd8643b2064b1e390355877c0"
+  },
+  "side_lying_internal_rotation": {
+    "generatedAt": "2026-06-03T10:25:08.551Z",
+    "frameCount": 3,
+    "hash": "f4086c26f0f871b85eb000268b6f8daa"
+  },
+  "cat_cow_stretch": {
+    "generatedAt": "2026-06-03T10:25:41.589Z",
+    "frameCount": 3,
+    "hash": "1a849506012d8fcd4ed7f5ef1fdf14dd"
+  },
+  "pelvic_tilts": {
+    "generatedAt": "2026-06-03T10:26:12.391Z",
+    "frameCount": 3,
+    "hash": "fba707c6485dabd3ceb2580263dab15b"
+  },
+  "glute_bridges": {
+    "generatedAt": "2026-06-03T10:26:42.359Z",
+    "frameCount": 3,
+    "hash": "71e61f72e0d417606322d4db002129c0"
+  },
+  "quad_sets": {
+    "generatedAt": "2026-06-03T10:27:15.259Z",
+    "frameCount": 3,
+    "hash": "e8d95b430603c547f11a5b2a00a66780"
+  },
+  "straight_leg_raises": {
+    "generatedAt": "2026-06-03T10:27:47.630Z",
+    "frameCount": 3,
+    "hash": "72e2c99e1260b1f109f73117dcf9fb22"
+  },
+  "clamshells": {
+    "generatedAt": "2026-06-03T10:28:21.168Z",
+    "frameCount": 3,
+    "hash": "232176ab8913b040ae3787b4d4c282ad"
+  },
+  "wrist_extension_stretch": {
+    "generatedAt": "2026-06-03T10:28:52.857Z",
+    "frameCount": 3,
+    "hash": "61458d1c32c73cadae2371992ef2b3c0"
+  },
+  "ankle_circles": {
+    "generatedAt": "2026-06-03T10:29:23.544Z",
+    "frameCount": 3,
+    "hash": "41273bebd15dfded47b082a408ee38da"
+  },
+  "single_leg_balance": {
+    "generatedAt": "2026-06-03T10:29:58.291Z",
+    "frameCount": 3,
+    "hash": "f70c2f4979c9f0fe71c3303be078c215"
+  },
+  "calf_stretch_wall": {
+    "generatedAt": "2026-06-03T10:30:31.607Z",
+    "frameCount": 3,
+    "hash": "4a46fa2479842709432c110949781ac4"
+  },
+  "torso_twists_seated": {
+    "generatedAt": "2026-06-03T10:31:01.013Z",
+    "frameCount": 3,
+    "hash": "50b0f73e9a649258a9f82c41962a54b6"
+  },
+  "kneeling_back_extension": {
+    "generatedAt": "2026-06-03T10:31:33.060Z",
+    "frameCount": 3,
+    "hash": "416c6c7f93964a87bce9c7d21fb919ee"
+  },
+  "modified_seat_side_straddle": {
+    "generatedAt": "2026-06-03T10:32:05.339Z",
+    "frameCount": 3,
+    "hash": "7e554d2fb2714e89b8384a0df779a07b"
+  },
+  "bird_dog": {
+    "generatedAt": "2026-06-03T10:32:39.814Z",
+    "frameCount": 3,
+    "hash": "2c8ff90af91c6a69c4f4e1426e101d1c"
+  },
+  "hip_bridge": {
+    "generatedAt": "2026-06-03T10:33:11.468Z",
+    "frameCount": 3,
+    "hash": "b514cda3b5815c224d0fa9fd4515106e"
+  },
+  "knee_to_chest": {
+    "generatedAt": "2026-06-03T10:33:39.310Z",
+    "frameCount": 3,
+    "hash": "0f2269ad36ec9b53a775cf06e27b0acb"
+  },
+  "sitting_rotation_stretch": {
+    "generatedAt": "2026-06-03T10:34:08.520Z",
+    "frameCount": 3,
+    "hash": "065ddb0c5e9a3abd6ae846748e98b12c"
+  },
+  "plank": {
+    "generatedAt": "2026-06-03T10:34:41.413Z",
+    "frameCount": 3,
+    "hash": "e88aa80ff717782b80569ad61011797b"
+  },
+  "modified_side_plank": {
+    "generatedAt": "2026-06-03T10:35:17.240Z",
+    "frameCount": 3,
+    "hash": "942608f6d86f8b56895a21385d0eee8b"
+  },
+  "abdominal_bracing": {
+    "generatedAt": "2026-06-03T10:35:49.332Z",
+    "frameCount": 3,
+    "hash": "5a099575835c679e04417fbddec79270"
+  },
+  "abdominal_crunch": {
+    "generatedAt": "2026-06-03T10:36:23.577Z",
+    "frameCount": 3,
+    "hash": "dd8bc588a240a857d8d2ed85b423d9f1"
+  }
+}

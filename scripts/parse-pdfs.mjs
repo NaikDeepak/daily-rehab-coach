@@ -1,5 +1,6 @@
 import fs from 'fs';
 import path from 'path';
+import crypto from 'crypto';
 import { fileURLToPath } from 'url';
 
 // Resolve current directory in ES Modules
@@ -10,6 +11,7 @@ const PROJECT_ROOT = path.resolve(__dirname, '..');
 const PDF_DIR = path.join(PROJECT_ROOT, 'src', 'pdf');
 const DB_JSON_PATH = path.join(PROJECT_ROOT, 'src', 'data', 'rehabDatabase.json');
 const ENV_PATH = path.join(PROJECT_ROOT, '.env');
+const CACHE_PATH = path.join(PROJECT_ROOT, 'src', 'data', '.parsed-pdfs.json');
 
 // Helper to load Gemini API key from environment or local .env file
 function getGeminiApiKey() {
@@ -144,6 +146,28 @@ Be extremely thorough and extract all exercises described in the document.`
   return JSON.parse(textResponse);
 }
 
+// Helpers for cache-based idempotency (skip unchanged PDFs)
+function getFileHash(filePath) {
+  const buffer = fs.readFileSync(filePath);
+  return crypto.createHash('md5').update(buffer).digest('hex');
+}
+
+function loadCache() {
+  if (fs.existsSync(CACHE_PATH)) {
+    try {
+      return JSON.parse(fs.readFileSync(CACHE_PATH, 'utf-8'));
+    } catch (e) {
+      console.warn('Could not parse cache file, starting fresh:', e.message);
+    }
+  }
+  return {};
+}
+
+function saveCache(cache) {
+  fs.mkdirSync(path.dirname(CACHE_PATH), { recursive: true });
+  fs.writeFileSync(CACHE_PATH, JSON.stringify(cache, null, 2), 'utf-8');
+}
+
 async function main() {
   console.log('--- Rehab Exercises PDF Parser ---');
 
@@ -204,8 +228,19 @@ async function main() {
     }
   }
 
+  const cache = loadCache();
+  const nextCache = { ...cache };
+  let dbChanged = false;
+
   for (const file of files) {
     const pdfPath = path.join(PDF_DIR, file);
+    const fileHash = getFileHash(pdfPath);
+
+    if (cache[file] === fileHash) {
+      console.log(`Skipping unchanged PDF: ${file} (matches cached hash)`);
+      continue;
+    }
+
     try {
       const parsedData = await parsePdfWithGemini(pdfPath, apiKey);
       if (parsedData && parsedData.categories) {
@@ -213,6 +248,8 @@ async function main() {
         for (const category of parsedData.categories) {
           mergeCategory(category);
         }
+        nextCache[file] = fileHash;
+        dbChanged = true;
       } else {
         console.warn(`Warning: Parsed data from ${file} did not contain categories.`);
       }
@@ -221,12 +258,17 @@ async function main() {
     }
   }
 
-  // Ensure directories exist
-  fs.mkdirSync(path.dirname(DB_JSON_PATH), { recursive: true });
+  if (dbChanged) {
+    // Ensure directories exist
+    fs.mkdirSync(path.dirname(DB_JSON_PATH), { recursive: true });
 
-  // Write out the consolidated JSON
-  fs.writeFileSync(DB_JSON_PATH, JSON.stringify(consolidatedCategories, null, 2), 'utf-8');
-  console.log(`\nSuccess! Database updated at ${DB_JSON_PATH}`);
+    // Write out the consolidated JSON
+    fs.writeFileSync(DB_JSON_PATH, JSON.stringify(consolidatedCategories, null, 2), 'utf-8');
+    saveCache(nextCache);
+    console.log(`\nSuccess! Database updated at ${DB_JSON_PATH}`);
+  } else {
+    console.log('\nNo updates to database required (all PDFs up-to-date).');
+  }
   
   // Print summary
   console.log('\n--- Extraction Summary ---');
